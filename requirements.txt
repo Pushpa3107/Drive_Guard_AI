@@ -1,0 +1,11 @@
+streamlit
+streamlit-webrtc
+streamlit-geolocation
+opencv-python
+av
+mediapipe
+numpy
+pandas
+Pillow
+requests
+pyttsx3
